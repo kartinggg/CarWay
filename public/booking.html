@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронювання — CarWay</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="booking-header">
+    
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="catalog.html">Автомобілі</a>
+    <a href="index.html#about">Про нас</a>
+    <a href="index.html#contacts">Контакти</a>
+</nav>
+
+    <a href="index.html" class="booking-logo">
+    <img src="images/logo2.png" alt="CarWay">
+</a>
+        
+    </nav>
+
+    <div class="account">
+        <button type="button" class="login-btn" id="account-btn">
+            Увійти
+        </button>
+    </div>
+</header>
+
+<main class="booking-page">
+    <h1>Бронювання автомобіля</h1>
+
+    <div class="booking-container">
+
+        <section class="booking-car">
+            <img id="booking-car-image"
+                 src="images/toyota-camry.png"
+                 alt="Автомобіль">
+
+            <h2 id="booking-car-name">Toyota Camry</h2>
+            <p id="booking-car-price">1800 грн / день</p>
+        </section>
+
+        <section class="booking-form">
+            <h2>Дані для бронювання</h2>
+
+            <form id="booking-form">
+                <label for="booking-name">ПІБ</label>
+                <input type="text" id="booking-name" required>
+
+                <label for="booking-phone">Телефон</label>
+                <input type="tel" id="booking-phone" required>
+
+                <label for="booking-start">Дата початку</label>
+                <input type="date" id="booking-start" required>
+
+                <label for="booking-end">Дата завершення</label>
+                <input type="date" id="booking-end" required>
+
+<div class="booking-total">
+    <p>Кількість днів: <span id="rental-days">0</span></p>
+    <p>Загальна вартість: <span id="rental-total">0</span> грн</p>
+</div>
+
+                <button type="submit">Забронювати</button>
+            </form>
+        </section>
+
+    </div>
+</main>
+<script src="booking.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

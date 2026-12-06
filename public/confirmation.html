@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Підтвердження — CarWay</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="booking-header">
+    <a href="index.html" class="booking-logo">
+        <img src="images/logo2.png" alt="CarWay">
+    </a>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Автомобілі</a>
+        <a href="index.html#about">Про нас</a>
+        <a href="index.html#contacts">Контакти</a>
+    
+    </nav>
+
+    <div class="account">
+        <button type="button" class="login-btn" id="account-btn">
+            Увійти
+        </button>
+    </div>
+</header>
+
+
+<main class="confirmation-page">
+    <div class="confirmation-card">
+
+        <div class="confirmation-icon">✓</div>
+
+        <h1>Бронювання оформлено!</h1>
+
+        <p>Ваше демонстраційне бронювання
+           успішно створено.</p>
+
+        <div class="confirmation-details">
+            <h2>Деталі бронювання</h2>
+
+            <p>Автомобіль:
+                <strong id="confirm-car"></strong>
+            </p>
+
+            <p>Клієнт:
+                <strong id="confirm-name"></strong>
+            </p>
+
+            <p>Дата початку:
+                <strong id="confirm-start"></strong>
+            </p>
+
+            <p>Дата завершення:
+                <strong id="confirm-end"></strong>
+            </p>
+
+            <p>Загальна вартість:
+                <strong id="confirm-total"></strong>
+            </p>
+        </div>
+
+        <a href="catalog.html" class="confirmation-button">
+            Повернутися до каталогу
+        </a>
+
+    </div>
+</main>
+
+<script src="confirmation.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

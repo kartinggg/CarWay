@@ -1,0 +1,1189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #31004F;
+}
+
+.header {
+    height: 55px;
+    background: #390068;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 0;
+}
+
+.logo img {
+    width: 110px;
+    max-height: 54px;
+    object-fit: contain;
+}
+
+.navigation {
+    display: flex;
+    gap: 48px;
+}
+
+.navigation a {
+    color: #B54AE8;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: white;
+}
+
+.account {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.account-icon {
+    font-size: 30px;
+    color: #171717;
+}
+
+.login-btn {
+    background: #A52CF0;
+    border: 1px solid #26003F;
+    border-radius: 10px;
+    padding: 6px 22px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.hero {
+    position: relative;
+    display: flex;
+    min-height: 440px;
+    overflow: visible;
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 51%;
+    padding: 38px 0 30px 40px;
+}
+
+
+.hero-content h1 {
+    font-family: cursive;
+    font-style: normal;
+    font-size: 43px;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    white-space: nowrap;
+    margin-bottom: 16px;
+}
+
+
+.hero-content p {
+    font-size: 26px;
+    line-height: 1.5;
+    color: #543A91;
+    text-align: center;
+    max-width: 440px;
+}
+
+.catalog-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin: 88px 0 0 22px;
+    padding: 12px 22px;
+    background: #B477F5;
+    border: 1px solid #390068;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.catalog-btn span {
+    font-size: 30px;
+    line-height: 1;
+}
+
+.catalog-btn:hover {
+    background: #9742F3;
+}
+
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.hero-image img {
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 150%;
+    object-fit: contain;
+    object-position: right bottom;
+    right: 0;
+    bottom: -20px;
+    max-width: none;
+    transform: translateY(50px);
+}
+
+
+.circle {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    border-radius: 50%;
+}
+
+.circle-one {
+    background: #E3BDF8;
+    top: 80px;
+    left: 0;
+}
+
+.circle-two {
+    background: #9742F3;
+    opacity: 0.8;
+    top: 85px;
+    left: 220px;
+}
+
+
+.search-section {
+    position: relative;
+    z-index: 3;
+    padding: 0 3%;
+    margin-top: 0px;
+}
+
+
+.search-form {
+    min-height: 125px;
+    background: #E3BDF8;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 25px 25px;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.search-field label {
+    color: #171717;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.search-field select,
+.search-field input {
+    max-width: 190px;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 16px;
+    color: #31004F;
+}
+
+.search-btn {
+    background: #B477F5;
+    border: 1px solid #390068;
+    border-radius: 20px;
+    padding: 18px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #31004F;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background: #9742F3;
+}
+
+@media (max-width: 800px) {
+    .header {
+        height: auto;
+        padding: 12px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .navigation a {
+        font-size: 16px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content {
+        padding: 30px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        white-space: normal;
+    }
+
+    .catalog-btn {
+        margin: 30px 0;
+    }
+
+    .hero-image {
+        min-height: 330px;
+    }
+
+    
+.hero-image img {
+    position: absolute;
+    z-index: 2;
+    width: 145%;
+    max-width: none;
+    right: 0;
+    bottom: -15px;
+}
+
+
+    .search-form {
+        flex-wrap: wrap;
+    }
+}
+
+/* Каталог автомобілів */
+
+.catalog-page {
+    padding: 45px 5%;
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+.catalog-page h1 {
+    color: #390068;
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.car-card {
+    background: #f7ebff;
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+}
+
+.car-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+}
+
+.car-card h2 {
+    color: #390068;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.car-card button {
+    background: #b477f5;
+    color: white;
+    border: 1px solid #390068;
+    border-radius: 25px;
+    padding: 12px 35px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.car-card button:hover {
+    background: #9742f3;
+}
+
+@media (max-width: 700px) {
+    .cars-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.header-logo {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Сітка автомобілів */
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 22px;
+}
+
+/* Картка автомобіля */
+.car-card {
+    position: relative;
+    background: #E3BDF8;
+    border-radius: 25px;
+    padding: 12px;
+    min-width: 0;
+    box-shadow: none;
+}
+
+/* Фото автомобіля */
+.car-card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+}
+
+/* Назва, ціна та кнопка */
+.car-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.car-info h2 {
+    font-size: 17px;
+    margin: 0;
+    color: #30004F;
+}
+
+.car-info p {
+    font-size: 16px;
+    margin: 2px 0 0;
+    color: #111;
+}
+
+.car-info button {
+    background: #B477F5;
+    border: 1px solid #30004F;
+    border-radius: 12px;
+    padding: 7px 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Сердечко */
+.favorite {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 34px;
+    color: #222;
+    line-height: 1;
+    z-index: 2;
+}
+.car-card img[alt="Skoda Octavia"] {
+    transform: scaleX(-1);
+}
+.catalog-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.catalog-filters {
+    background: #F5E8FF;
+    border-radius: 25px;
+    padding: 25px 20px;
+}
+
+.catalog-filters h2 {
+    font-size: 22px;
+    color: #33005B;
+    margin-bottom: 20px;
+}
+
+.catalog-layout .cars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.catalog-filters label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #33005B;
+}
+
+.catalog-filters select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #33005B;
+    border-radius: 12px;
+    background: white;
+    font-size: 16px;
+}
+.catalog-filters input[type="range"] {
+    width: 100%;
+    margin-top: 12px;
+    accent-color: #9742F3;
+    cursor: pointer;
+}
+
+.price-text {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #33005B;
+    margin-top: 10px;
+}
+.apply-filters {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: #9742F3;
+    color: white;
+    border: 1px solid #33005B;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.apply-filters:hover {
+    background: #B477F5;
+}
+.catalog-sort {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.catalog-sort label {
+    font-size: 16px;
+    color: #33005B;
+}
+
+.catalog-sort select {
+    padding: 10px 15px;
+    border: 1px solid #33005B;
+    border-radius: 12px;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.catalog-content {
+    min-width: 0;
+}
+
+/* Сторінка бронювання */
+
+.booking-header {
+    background: #39006B;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.booking-logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.booking-header nav {
+    display: flex;
+    gap: 45px;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+}
+
+
+.booking-header nav a {
+    color: #C56AFF;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.booking-page {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.booking-page h1 {
+    text-align: center;
+    color: #33005B;
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.booking-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.booking-car,
+.booking-form {
+    background: #F5E8FF;
+    padding: 30px;
+    border-radius: 25px;
+}
+
+.booking-car img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    transform: scaleX(-1);
+}
+
+.booking-car h2,
+.booking-form h2 {
+    color: #33005B;
+    margin: 20px 0;
+}
+
+.booking-car p {
+    font-size: 22px;
+    color: #9742F3;
+    font-weight: bold;
+}
+
+.booking-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-form label {
+    color: #33005B;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.booking-form input {
+    padding: 12px;
+    border: 1px solid #33005B;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.booking-form button {
+    margin-top: 20px;
+    padding: 14px;
+    background: #9742F3;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.booking-form button:hover {
+    background: #B477F5;
+}
+.booking-logo img {
+    width: 110px;
+    height: auto;
+    display: block;
+}
+
+/* Логотип ближче до лівого кута */
+.booking-header {
+    padding: 10px 20px;
+}
+
+.booking-logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+/* Зменшення блоків бронювання */
+.booking-page {
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+.booking-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.booking-car,
+.booking-form {
+    padding: 22px;
+}
+
+.booking-car img {
+    height: 250px;
+}
+
+/* Тонка верхня панель */
+.booking-header {
+    height: 60px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.booking-logo img {
+    width: 110px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.booking-header nav a {
+    font-size: 20px;
+}
+
+
+.booking-header {
+    height: 60px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+.booking-logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.booking-logo img {
+    width: 100px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* Логотип на сторінці бронювання */
+.booking-header {
+    height: 70px;
+    padding: 0 20px;
+    background: #39006B;
+    display: flex;
+    align-items: center;
+}
+
+.booking-logo {
+    display: flex;
+    align-items: center;
+}
+
+.booking-logo img {
+    width: 140px;
+    height: auto;
+    max-height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+.booking-header {
+    height: 55px;
+    min-height: 55px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.booking-logo img {
+    width: 150px;
+    height: 50px;
+    max-height: 50px;
+    object-fit: contain;
+}
+
+.booking-header {
+    padding-left: 10 !important;
+}
+
+.booking-logo {
+    margin-left: -35px;
+}
+
+.booking-total {
+    background: #ffffff;
+    border: 2px solid #9742F3;
+    border-radius: 15px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.booking-total p {
+    color: #33005B;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+#rental-total {
+    color: #9742F3;
+    font-size: 24px;
+}
+
+.confirmation-page {
+    min-height: calc(100vh - 55px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #F8F0FF;
+}
+
+.confirmation-card {
+    background: white;
+    max-width: 600px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(51, 0, 91, 0.12);
+}
+
+.confirmation-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: #32B768;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+}
+
+.confirmation-card h1 {
+    color: #33005B;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.confirmation-card > p {
+    color: #666;
+    font-size: 17px;
+}
+
+.confirmation-details {
+    background: #F5E8FF;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.confirmation-details h2 {
+    color: #33005B;
+    margin-bottom: 20px;
+}
+
+.confirmation-details p {
+    margin: 12px 0;
+    color: #444;
+}
+
+.confirmation-details strong {
+    color: #33005B;
+}
+
+.confirmation-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #9742F3;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.confirmation-button:hover {
+    background: #B477F5;
+}
+
+.my-bookings-page {
+    max-width: 1100px;
+    min-height: calc(100vh - 55px);
+    margin: 0 auto;
+    padding: 50px 25px;
+}
+
+.my-bookings-page h1 {
+    text-align: center;
+    color: #33005B;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.my-bookings-page > p {
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+}
+
+#bookings-list {
+    background: #F5E8FF;
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 35px;
+    text-align: center;
+    color: #33005B;
+    font-size: 18px;
+}
+
+.auth-page {
+    min-height: calc(100vh - 55px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F7EFFF;
+    padding: 40px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(51, 0, 91, 0.1);
+}
+
+.auth-card h1 {
+    color: #33005B;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-card > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-card label {
+    color: #33005B;
+    font-weight: bold;
+}
+
+.auth-card input {
+    padding: 13px;
+    border: 1px solid #C9A4E8;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.auth-card button {
+    background: #9742F3;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.auth-card button:hover {
+    background: #7E2CD7;
+}
+
+.auth-card .auth-switch {
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.auth-switch a {
+    color: #9742F3;
+    font-weight: bold;
+}
+
+.booking-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.booking-header nav {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    visibility: visible;
+    opacity: 1;
+}
+
+.booking-header .account {
+    margin-left: auto;
+}
+
+/* Картки моїх бронювань */
+
+#bookings-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.booking-item {
+    background: #f3e5ff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.booking-car-photo {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.booking-item h3 {
+    color: #350064;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.booking-item p {
+    color: #350064;
+    font-size: 16px;
+    margin: 6px 0;
+}
+#bookings-list {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+.booking-item {
+    width: 100%;
+    max-width: 350px;
+}
+
+.cancel-booking-btn {
+    background: #7b2cbf;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.cancel-booking-btn:hover {
+    background: #5a189a;
+}
+
+.cancel-booking-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* Сторінка "Про нас" */
+
+.about-page {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+    color: #33005B;
+}
+
+.about-page h1 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    background: #F3E5FC;
+    border-radius: 30px;
+    padding: 40px;
+}
+
+.about-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.about-content ul {
+    font-size: 20px;
+    line-height: 2;
+    padding-left: 25px;
+}
+
+.about-btn {
+    display: inline-block;
+    background: #9742F3;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #6D20C5;
+}
+.about-advantages {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.advantages-text {
+    flex: 1;
+}
+
+.about-photo {
+    width: 60%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+@media (max-width: 768px) {
+    .about-advantages {
+        flex-direction: column;
+    }
+
+    .about-photo {
+        width: 100%;
+    }
+}
+/* Сторінка "Контакти" */
+
+.contacts-page {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+    color: #33005B;
+}
+
+.contacts-page h1 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.contacts-content {
+    background: #F3E5FC;
+    border-radius: 30px;
+    padding: 40px;
+}
+
+.contacts-content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contacts-content p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background: white;
+    border-radius: 25px;
+    padding: 30px;
+    border: 2px solid #DFC0F7;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #9742F330;
+}
+
+.contact-card h3 {
+    color: #9742F3;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .contacts-grid {
+        grid-template-columns: 1fr;
+    }
+}

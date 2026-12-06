@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarWay — Оренда автомобілів</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo2.png" alt="CarWay">
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="catalog.html">Автомобілі</a>
+            <a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a>
+        </nav>
+
+        <div class="account">
+            
+<svg class="account-icon" width="30" height="30"
+     viewBox="0 0 24 24" fill="none"
+     stroke="currentColor" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="7" r="4"></circle>
+    <path d="M4 21v-2a8 8 0 0 1 16 0v2H4z"></path>
+</svg>
+
+            <button type="button" class="login-btn" id="account-btn" onclick="if (this.textContent.trim() === 'Увійти') window.location.href='register.html'">Увійти</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Орендуй автомобіль легко!</h1>
+
+                <p>
+                    Обирай автомобіль для комфортних<br>
+                    поїздок за вигідною ціною
+                </p>
+
+                <a href="catalog.html" class="catalog-btn">
+                    Переглянути автомобілі
+                    <span>➜</span>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/main-bmw.png"
+                     alt="Фіолетова BMW">
+            </div>
+        </section>
+
+        <section class="search-section">
+            <form class="search-form" action="catalog.html">
+                <div class="search-field">
+                    <label for="location">Місце отримання</label>
+                    <select id="location" name="location">
+                        <option value="Київ">м. Київ</option>
+                        <option value="Конотоп">м. Конотоп</option>
+                        <option value="Суми">м. Суми</option>
+                    </select>
+                </div>
+
+                <div class="search-field">
+    <label for="start-date">Дата початку</label>
+    <input type="date" id="start-date"
+           name="start" required>
+</div>
+
+<div class="search-field">
+    <label for="end-date">Дата завершення</label>
+    <input type="date" id="end-date"
+           name="end" required>
+</div>
+
+                <button type="submit" class="search-btn">
+                    ⌕ Знайти автомобіль
+                </button>
+            </form>
+        </section>
+    </main>
+
+<script src="auth.js"></script>
+<script>
+    const startDate = document.getElementById("start-date");
+    const endDate = document.getElementById("end-date");
+
+    function formatDate(date) {
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, "0");
+        const day = String(date.getDate()).padStart(2, "0");
+        return `${year}-${month}-${day}`;
+    }
+
+    const today = new Date();
+    startDate.min = formatDate(today);
+
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    endDate.min = formatDate(tomorrow);
+
+    startDate.addEventListener("change", function () {
+        if (!startDate.value) return;
+
+        const nextDay = new Date(startDate.value + "T00:00:00");
+        nextDay.setDate(nextDay.getDate() + 1);
+
+        endDate.min = formatDate(nextDay);
+
+        if (endDate.value && endDate.value < endDate.min) {
+            endDate.value = "";
+        }
+    });
+</script>
+</body>
+</html>

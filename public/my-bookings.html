@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої бронювання — CarWay</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="booking-header">
+    <a href="index.html" class="booking-logo">
+        <img src="images/logo2.png" alt="CarWay">
+    </a>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Автомобілі</a>
+        <a href="index.html#about">Про нас</a>
+        <a href="index.html#contacts">Контакти</a>
+   
+    </nav>
+
+    <div class="account">
+        <button type="button" class="login-btn" id="account-btn">
+            Увійти
+        </button>
+    </div>
+</header>
+
+
+<main class="my-bookings-page">
+    <h1>Мої бронювання</h1>
+    <p>Тут відображатимуться ваші замовлення автомобілів.</p>
+
+    <div id="bookings-list">
+    <p>Завантаження бронювань...</p>
+</div>
+</main>
+<script src="auth.js"></script>
+<script src="my-bookings.js"></script>
+</body>
+</html>
